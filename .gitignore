@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.env
+.env.*
+*.wav
+*.pkl
+*.csv
+*.out
+*.err
+*.log
+*.jsonl
+.claude-plugin/types/
+
+# Only reviewed lab tests belong in the public repository.
+/lab/*
+!/lab/test_listener.py
+!/lab/test_listener_loop.py
+!/lab/test_player.py

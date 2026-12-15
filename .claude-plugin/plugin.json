@@ -1,0 +1,56 @@
+{
+  "name": "live-voice",
+  "version": "0.8.0",
+  "description": "Hands-free spoken conversation: replies read aloud through a local Pocket TTS server, a local Whisper listener for what you say, and a guard that holds risky steps from spoken requests for a click: /live on|off|stop|status|test",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "ttsUrl": {
+      "type": "string",
+      "title": "Pocket TTS endpoint",
+      "description": "The Pocket TTS server's /tts endpoint (pocket-tts serve listens on http://localhost:8000)",
+      "default": "http://localhost:8000/tts"
+    },
+    "voice": {
+      "type": "string",
+      "title": "Voice",
+      "description": "A Pocket TTS built-in voice name (alba, jane, george, michael, paul, mary, ...) or an http(s)/hf URL of a voice",
+      "default": "alba"
+    },
+    "whisperModel": {
+      "type": "string",
+      "title": "Whisper model",
+      "description": "The local faster-whisper model the microphone listener transcribes with (tiny.en, base.en, small.en, medium.en)",
+      "default": "base.en"
+    },
+    "transcriber": {
+      "type": "string",
+      "title": "What hears the microphone",
+      "description": "local: Whisper on this machine. cloud: a hosted model, with its audio/transcriptions address in LIVE_VOICE_STT_URL and its key in LIVE_VOICE_STT_KEY. /live hear local|cloud changes it and is remembered",
+      "options": ["local", "cloud"],
+      "default": "local"
+    },
+    "sideModel": {
+      "type": "string",
+      "title": "Side voice model",
+      "description": "The model that answers when you speak while Claude works: an alias (haiku, sonnet) or a full model id. It gets a short brief, not the conversation",
+      "default": "haiku"
+    },
+    "startOn": {
+      "type": "boolean",
+      "title": "Start sessions with live voice on",
+      "description": "Start every session with live mode already on",
+      "default": false
+    },
+    "minChars": {
+      "type": "number",
+      "title": "Minimum sentence length",
+      "description": "Sentences shorter than this many characters are joined with the next one before they are spoken",
+      "default": 16,
+      "min": 0,
+      "max": 200
+    }
+  },
+  "author": {
+    "name": "Live Voice contributors"
+  }
+}
