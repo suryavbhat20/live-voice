@@ -1,3 +1,5 @@
+![Live Voice banner with a studio microphone and orange sound waves](assets/live-voice.png)
+
 # Live Voice for Claude Code
 
 Speak a prompt, hear the reply as it streams, and interrupt playback with your voice.
@@ -5,6 +7,8 @@ When Claude is busy, you can ask a quick question without cancelling the task.
 Say **stop** to cancel the running turn or **turn off live mode** to end the voice session.
 
 [Setup](#setup) · [Voice controls](#the-row-above-the-prompt) · [Cloud transcription](#hearing-with-a-hosted-model) · [Development](#development)
+
+![Simulated voice session showing a spoken interruption and a revised Python answer that preserves item order](assets/demo.gif)
 
 ## Before you start
 
